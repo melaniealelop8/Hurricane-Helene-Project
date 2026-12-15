@@ -1,6 +1,6 @@
 # North Carolina: Total Population and Resources
 
-Welcome to my web map! This project was created by me (Melanie Lopez) in an effort to present the populations of North Carolina counties and the number of critical resources in relation to natural disasters. 
+Welcome to my web map! This project was created by me (Melanie Lopez) in an effort to present the populations of North Carolina counties and the number of critical resources in relation to Hurricane Helene. 
 
 ## Map Features
 
