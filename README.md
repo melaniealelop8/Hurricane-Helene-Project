@@ -21,4 +21,5 @@ The remaining features of this map are different point clusters representing hos
 
 ## Data Used
 County population estimates | nc osbm. (n.d.). https://www.osbm.nc.gov/facts-figures/population-demographics/state-demographer/county-population-estimates 
+
 Greene, B., & Waddell, S. (2024). The devastation of hurricane helene: The fifth district. Regional Matters. https://www.richmondfed.org/region_communities/regional_data_analysis/regional_matters/2024/rm_10_11_24_devastation_hurricane_helene 
