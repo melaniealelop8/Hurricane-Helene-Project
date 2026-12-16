@@ -6,7 +6,7 @@ Welcome to my web map! This project was created by me (Melanie Lopez) in an effo
 
 ### General Instruction
 
-This is an interactive map, Yipee! Interactive maps make learning information more fun for everyone. You have access to tools that will help you visualize and navigate through important information. Beginning at the top left, you will see two buttons that you can use to zoom in and out of the map. At the top right is an expandable legend that will give you access to different regions and points. 
+This is an interactive map, Yipee! You have access to tools that will help you visualize and navigate through information. Beginning at the top left, you will see two buttons that you can use to zoom in and out of the map. At the top right is an expandable legend that will give you access to different regions and points. 
 
 
 ### Foundation
